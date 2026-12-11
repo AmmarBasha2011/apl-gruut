@@ -1,0 +1,20 @@
+{
+  "name": "gruut",
+  "package": "gruut",
+  "version": "1.0.0",
+  "title": "مكتبة gruut للغة APL",
+  "description": "مكتبة gruut للغة APL. كلمات عربية للغة APL تلف حزمة gruut.",
+  "entry": "gruut_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gruut"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gruut"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gruut"
+}
