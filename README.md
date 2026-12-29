@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة gruut للغة APL
 
 مكتبة gruut للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `gruut`.
